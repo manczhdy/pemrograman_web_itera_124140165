@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Database lokal (testing)
+*.sqlite
+*.db
+
+# Node (bonus React, tidak dikerjakan tapi di-ignore untuk berjaga-jaga)
+node_modules/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
